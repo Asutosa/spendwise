@@ -1,0 +1,423 @@
+Date,Department,Category,Description,Vendor,Amount,Payment Method,Status
+2025-02-02,Finance,Training,Professional development,Learning Academy,446.05,Petty Cash,Approved
+2025-10-06,Human Resources,Travel,Conference travel,Global Travel Co,757.85,Corporate Card,Reconciled
+2025-08-24,Engineering,Equipment,Equipment upgrade,Office Equipment Ltd,1959.32,Corporate Card,Pending
+2025-06-07,Sales,Software,Cloud platform usage,ProductivityHub,535.35,Invoice,Approved
+2025-06-05,Finance,Software,Annual subscription,DataSync,507.11,Bank Transfer,Pending
+2025-11-06,Finance,Software,Annual subscription,CloudForge,720.86,Invoice,Approved
+2025-01-31,Marketing,Marketing,Media placement,AdReach,1031.16,Petty Cash,Approved
+2025-09-09,Marketing,Travel,Conference travel,SkyWay Airlines,1031.16,Corporate Card,Reconciled
+2025-03-14,Sales,Software,Software license,DataSync,712.15,Bank Transfer,Reconciled
+2025-02-03,Operations,Utilities,Service fee,ClearWater,312.62,Invoice,Reconciled
+2025-07-09,Engineering,Equipment,Equipment upgrade,Office Equipment Ltd,1496.82,Petty Cash,Approved
+2025-12-18,Operations,Utilities,Monthly utility charge,ClearWater,781.68,Invoice,Approved
+2025-09-22,Human Resources,Travel,Client visit,Premier Hotels,563.61,Bank Transfer,Approved
+2025-10-02,Sales,Marketing,Media placement,Creative Studio,311.01,Invoice,Reconciled
+2025-09-16,Engineering,Travel,Client visit,SkyWay Airlines,330.94,Petty Cash,Approved
+2025-10-10,Sales,Marketing,Media placement,AdReach,1212.23,Bank Transfer,Pending
+2025-07-04,Marketing,Software,Annual subscription,DataSync,657.03,Petty Cash,Approved
+2025-02-16,Operations,Travel,Conference travel,SkyWay Airlines,910.89,Petty Cash,Pending
+2025-10-30,Human Resources,Training,Course enrollment,Business Institute,683.98,Bank Transfer,Approved
+2025-06-12,Marketing,Meals,Team lunch,City Bistro,25.0,Corporate Card,Pending
+2025-06-30,Marketing,Software,Software license,DataSync,740.07,Petty Cash,Approved
+2025-05-14,Operations,Equipment,Equipment upgrade,TechSource,2783.71,Corporate Card,Approved
+2025-03-07,Sales,Meals,Team lunch,Catering Plus,84.74,Bank Transfer,Approved
+2025-11-30,Human Resources,Travel,Team travel,SkyWay Airlines,823.71,Corporate Card,Approved
+2025-10-09,Sales,Meals,Team lunch,City Bistro,103.11,Invoice,Pending
+2025-08-20,Sales,Travel,Client visit,SkyWay Airlines,652.63,Bank Transfer,Approved
+2025-05-25,Operations,Travel,Conference travel,Global Travel Co,841.52,Invoice,Approved
+2025-10-24,Finance,Software,Cloud platform usage,DataSync,974.75,Petty Cash,Approved
+2025-07-16,Marketing,Marketing,Media placement,Creative Studio,1971.7,Petty Cash,Approved
+2025-06-09,Marketing,Software,Cloud platform usage,DataSync,573.57,Petty Cash,Approved
+2025-06-12,Sales,Travel,Team travel,Global Travel Co,1583.43,Corporate Card,Pending
+2025-03-23,Finance,Travel,Conference travel,SkyWay Airlines,961.83,Bank Transfer,Approved
+2025-02-03,Engineering,Equipment,Equipment upgrade,TechSource,2904.83,Corporate Card,Pending
+2025-07-19,Operations,Utilities,Recurring utility,Metro Electric,503.02,Petty Cash,Pending
+2025-11-16,Human Resources,Travel,Conference travel,SkyWay Airlines,993.58,Invoice,Pending
+2025-01-23,Sales,Marketing,Media placement,BrandWorks,1353.5,Bank Transfer,Approved
+2025-11-05,Human Resources,Meals,Team lunch,Catering Plus,295.76,Invoice,Reconciled
+2025-10-25,Operations,Equipment,Equipment upgrade,TechSource,2336.31,Invoice,Approved
+2025-04-10,Engineering,Training,Workshop,Business Institute,361.18,Bank Transfer,Pending
+2025-08-16,Operations,Utilities,Recurring utility,ClearWater,696.36,Bank Transfer,Approved
+2025-03-01,Human Resources,Travel,Conference travel,Global Travel Co,829.69,Corporate Card,Approved
+2025-09-30,Sales,Meals,Team lunch,City Bistro,116.0,Bank Transfer,Reconciled
+2025-09-10,Operations,Equipment,Equipment upgrade,TechSource,2372.42,Bank Transfer,Approved
+2025-05-08,Engineering,Travel,Team travel,Global Travel Co,960.34,Petty Cash,Pending
+2025-01-25,Engineering,Training,Workshop,Business Institute,526.8,Petty Cash,Pending
+2025-12-16,Finance,Office Supplies,Desk supplies,OfficeMart,180.88,Petty Cash,Pending
+2025-06-10,Sales,Meals,Team lunch,Harvest Cafe,156.49,Corporate Card,Approved
+2025-11-18,Marketing,Marketing,Media placement,BrandWorks,1378.49,Petty Cash,Approved
+2025-09-02,Marketing,Travel,Conference travel,Global Travel Co,305.96,Bank Transfer,Approved
+2025-10-08,Human Resources,Travel,Conference travel,SkyWay Airlines,1171.64,Bank Transfer,Reconciled
+2025-10-01,Marketing,Software,Software license,CloudForge,426.59,Petty Cash,Approved
+2025-03-12,Sales,Meals,Team lunch,Harvest Cafe,69.33,Petty Cash,Approved
+2025-05-12,Engineering,Travel,Conference travel,SkyWay Airlines,930.58,Corporate Card,Approved
+2025-06-18,Marketing,Meals,Catering,Harvest Cafe,144.12,Bank Transfer,Approved
+2025-06-29,Sales,Software,Software license,ProductivityHub,492.23,Invoice,Approved
+2025-01-16,Marketing,Travel,Conference travel,Premier Hotels,1226.32,Invoice,Approved
+2025-07-16,Engineering,Training,Professional development,Business Institute,254.51,Bank Transfer,Approved
+2025-02-25,Marketing,Software,Software license,CloudForge,557.42,Invoice,Approved
+2025-09-25,Marketing,Travel,Team travel,Premier Hotels,755.53,Petty Cash,Reconciled
+2025-09-03,Marketing,Travel,Conference travel,Premier Hotels,934.51,Corporate Card,Approved
+2025-11-29,Marketing,Marketing,Creative services,BrandWorks,1317.12,Invoice,Reconciled
+2025-09-26,Engineering,Equipment,Office hardware,Office Equipment Ltd,1165.03,Invoice,Approved
+2025-05-12,Marketing,Software,Software license,DataSync,814.77,Petty Cash,Approved
+2025-12-15,Human Resources,Travel,Team travel,Premier Hotels,970.95,Bank Transfer,Pending
+2025-05-28,Finance,Travel,Team travel,SkyWay Airlines,320.93,Corporate Card,Reconciled
+2025-04-28,Operations,Utilities,Service fee,ClearWater,163.54,Invoice,Approved
+2025-11-22,Engineering,Training,Workshop,SkillPath,477.93,Invoice,Approved
+2025-05-14,Operations,Utilities,Monthly utility charge,Metro Electric,479.78,Bank Transfer,Approved
+2025-01-28,Sales,Marketing,Creative services,BrandWorks,1156.56,Petty Cash,Reconciled
+2025-06-19,Sales,Meals,Team lunch,Harvest Cafe,138.63,Petty Cash,Approved
+2025-10-14,Marketing,Travel,Client visit,Global Travel Co,3468.59,Corporate Card,Reconciled
+2025-03-10,Engineering,Training,Professional development,Learning Academy,639.21,Petty Cash,Approved
+2025-06-16,Engineering,Equipment,Equipment upgrade,TechSource,1100.0,Corporate Card,Approved
+2025-02-16,Engineering,Travel,Client visit,Premier Hotels,560.32,Bank Transfer,Reconciled
+2025-09-05,Operations,Equipment,Hardware purchase,Industrial Supply,1111.21,Corporate Card,Pending
+2025-06-21,Operations,Travel,Client visit,Premier Hotels,1046.06,Bank Transfer,Pending
+2025-04-29,Marketing,Software,Cloud platform usage,ProductivityHub,933.23,Petty Cash,Reconciled
+2025-03-23,Engineering,Equipment,Office hardware,TechSource,1528.26,Bank Transfer,Approved
+2025-07-23,Operations,Travel,Team travel,Global Travel Co,118.18,Invoice,Reconciled
+2025-08-30,Marketing,Travel,Conference travel,SkyWay Airlines,383.42,Corporate Card,Approved
+2025-12-05,Sales,Marketing,Creative services,AdReach,850.12,Invoice,Reconciled
+2025-06-07,Marketing,Marketing,Creative services,BrandWorks,965.75,Bank Transfer,Approved
+2025-02-27,Sales,Travel,Client visit,Premier Hotels,814.21,Invoice,Approved
+2025-10-27,Marketing,Software,Cloud platform usage,DataSync,658.78,Petty Cash,Pending
+2025-08-15,Sales,Travel,Client visit,Premier Hotels,846.34,Invoice,Approved
+2025-09-10,Sales,Software,Annual subscription,CloudForge,888.72,Corporate Card,Approved
+2025-02-05,Sales,Software,Annual subscription,ProductivityHub,496.21,Bank Transfer,Reconciled
+2025-04-23,Sales,Marketing,Creative services,BrandWorks,837.83,Corporate Card,Approved
+2025-10-04,Finance,Office Supplies,Stationery,Paper & Co,210.17,Bank Transfer,Pending
+2025-10-27,Human Resources,Office Supplies,Office consumables,Paper & Co,83.25,Corporate Card,Reconciled
+2025-06-06,Finance,Software,Cloud platform usage,ProductivityHub,738.65,Invoice,Pending
+2025-10-17,Marketing,Travel,Team travel,Global Travel Co,984.1,Bank Transfer,Approved
+2025-10-31,Operations,Office Supplies,Office consumables,Workspace Depot,170.71,Corporate Card,Approved
+2025-05-20,Operations,Travel,Team travel,SkyWay Airlines,1478.1,Corporate Card,Pending
+2025-11-20,Sales,Travel,Client visit,SkyWay Airlines,743.12,Petty Cash,Approved
+2025-04-14,Operations,Office Supplies,Stationery,Workspace Depot,309.8,Petty Cash,Approved
+2025-03-28,Engineering,Equipment,Office hardware,TechSource,1657.98,Petty Cash,Approved
+2025-09-03,Human Resources,Training,Professional development,SkillPath,265.46,Corporate Card,Pending
+2025-08-18,Engineering,Software,Cloud platform usage,DataSync,665.91,Bank Transfer,Pending
+2025-02-20,Marketing,Travel,Conference travel,SkyWay Airlines,592.15,Petty Cash,Pending
+2025-10-27,Operations,Utilities,Recurring utility,Metro Electric,383.18,Invoice,Approved
+2025-03-13,Operations,Utilities,Recurring utility,ClearWater,592.26,Corporate Card,Pending
+2025-10-17,Engineering,Equipment,Hardware purchase,TechSource,2150.02,Corporate Card,Pending
+2025-01-03,Engineering,Software,Cloud platform usage,ProductivityHub,508.46,Bank Transfer,Approved
+2025-10-14,Engineering,Training,Course enrollment,Business Institute,645.88,Petty Cash,Reconciled
+2025-10-11,Engineering,Software,Cloud platform usage,CloudForge,913.33,Corporate Card,Approved
+2025-10-08,Engineering,Equipment,Office hardware,TechSource,2704.87,Petty Cash,Approved
+2025-08-28,Finance,Training,Course enrollment,SkillPath,568.94,Invoice,Pending
+2025-06-19,Engineering,Travel,Client visit,Global Travel Co,1403.34,Petty Cash,Approved
+2025-09-11,Sales,Marketing,Campaign spend,AdReach,410.06,Petty Cash,Approved
+2025-04-10,Sales,Software,Annual subscription,CloudForge,577.68,Bank Transfer,Approved
+2025-10-09,Operations,Office Supplies,Office consumables,Workspace Depot,125.38,Petty Cash,Reconciled
+2025-07-20,Engineering,Equipment,Office hardware,Industrial Supply,1875.11,Corporate Card,Reconciled
+2025-06-15,Operations,Office Supplies,Office consumables,OfficeMart,144.0,Bank Transfer,Approved
+2025-07-02,Sales,Software,Software license,CloudForge,612.2,Corporate Card,Pending
+2025-07-24,Human Resources,Travel,Team travel,Premier Hotels,1575.82,Corporate Card,Approved
+2025-01-14,Sales,Software,Software license,DataSync,611.39,Corporate Card,Approved
+2025-02-20,Operations,Travel,Client visit,Premier Hotels,1087.59,Corporate Card,Reconciled
+2025-03-30,Human Resources,Office Supplies,Desk supplies,Workspace Depot,165.37,Corporate Card,Approved
+2025-02-11,Engineering,Training,Workshop,Learning Academy,492.72,Bank Transfer,Approved
+2025-06-08,Finance,Travel,Client visit,Premier Hotels,952.0,Corporate Card,Approved
+2025-08-29,Engineering,Equipment,Office hardware,TechSource,5528.73,Corporate Card,Pending
+2025-08-24,Finance,Training,Course enrollment,Business Institute,675.77,Petty Cash,Approved
+2025-06-19,Sales,Software,Cloud platform usage,DataSync,1024.78,Corporate Card,Approved
+2025-11-04,Marketing,Travel,Client visit,SkyWay Airlines,1052.95,Corporate Card,Reconciled
+2025-07-23,Human Resources,Training,Professional development,Learning Academy,579.04,Corporate Card,Approved
+2025-01-29,Marketing,Software,Software license,DataSync,388.18,Corporate Card,Pending
+2025-10-03,Finance,Training,Professional development,SkillPath,465.24,Invoice,Approved
+2025-07-26,Marketing,Meals,Team lunch,Catering Plus,186.07,Petty Cash,Approved
+2025-08-17,Sales,Software,Cloud platform usage,DataSync,847.01,Invoice,Reconciled
+2025-07-23,Marketing,Travel,Conference travel,Premier Hotels,1020.36,Invoice,Reconciled
+2025-07-19,Sales,Marketing,Campaign spend,AdReach,1572.29,Corporate Card,Pending
+2025-02-02,Sales,Software,Cloud platform usage,DataSync,761.65,Petty Cash,Approved
+2025-07-21,Human Resources,Office Supplies,Stationery,Paper & Co,255.62,Corporate Card,Approved
+2025-10-14,Finance,Software,Annual subscription,ProductivityHub,715.83,Invoice,Reconciled
+2025-04-20,Finance,Office Supplies,Desk supplies,OfficeMart,490.58,Bank Transfer,Pending
+2025-08-06,Sales,Marketing,Campaign spend,Creative Studio,1341.05,Petty Cash,Approved
+2025-01-12,Engineering,Training,Workshop,Learning Academy,25.0,Bank Transfer,Approved
+2025-05-06,Human Resources,Training,Workshop,Business Institute,544.32,Invoice,Pending
+2025-06-07,Marketing,Travel,Team travel,SkyWay Airlines,25.0,Bank Transfer,Approved
+2025-12-20,Human Resources,Travel,Team travel,SkyWay Airlines,376.95,Invoice,Reconciled
+2025-03-19,Engineering,Software,Cloud platform usage,ProductivityHub,752.78,Petty Cash,Approved
+2025-04-10,Operations,Office Supplies,Office consumables,Workspace Depot,210.08,Invoice,Approved
+2025-05-28,Operations,Office Supplies,Office consumables,OfficeMart,106.77,Bank Transfer,Approved
+2025-12-24,Operations,Utilities,Service fee,UtilityNet,390.4,Bank Transfer,Pending
+2025-11-04,Operations,Utilities,Service fee,Metro Electric,769.44,Invoice,Pending
+2025-01-13,Finance,Training,Workshop,Learning Academy,398.68,Bank Transfer,Reconciled
+2025-03-26,Finance,Travel,Client visit,SkyWay Airlines,1695.77,Corporate Card,Approved
+2025-10-23,Operations,Utilities,Monthly utility charge,Metro Electric,519.65,Bank Transfer,Approved
+2025-01-21,Human Resources,Meals,Client meal,City Bistro,159.99,Corporate Card,Approved
+2025-11-05,Sales,Travel,Conference travel,SkyWay Airlines,1487.61,Corporate Card,Approved
+2025-04-12,Marketing,Software,Annual subscription,DataSync,679.81,Bank Transfer,Pending
+2025-11-27,Marketing,Travel,Client visit,SkyWay Airlines,616.72,Petty Cash,Pending
+2025-04-16,Marketing,Meals,Catering,Catering Plus,134.62,Petty Cash,Reconciled
+2025-06-06,Human Resources,Office Supplies,Office consumables,Paper & Co,177.76,Bank Transfer,Approved
+2025-08-27,Operations,Travel,Team travel,SkyWay Airlines,496.22,Bank Transfer,Approved
+2025-02-15,Finance,Office Supplies,Stationery,OfficeMart,163.88,Corporate Card,Approved
+2025-07-20,Human Resources,Meals,Client meal,Catering Plus,103.63,Petty Cash,Approved
+2025-07-01,Engineering,Travel,Client visit,Global Travel Co,1257.35,Corporate Card,Approved
+2025-10-10,Sales,Meals,Catering,Catering Plus,141.7,Petty Cash,Pending
+2025-12-25,Finance,Travel,Client visit,Global Travel Co,855.97,Petty Cash,Pending
+2025-08-28,Engineering,Travel,Conference travel,Global Travel Co,914.69,Invoice,Approved
+2025-05-28,Engineering,Training,Professional development,Business Institute,517.48,Bank Transfer,Approved
+2025-05-27,Engineering,Training,Course enrollment,SkillPath,583.62,Petty Cash,Approved
+2025-05-31,Marketing,Travel,Team travel,Premier Hotels,617.6,Invoice,Approved
+2025-10-21,Marketing,Meals,Client meal,Catering Plus,88.96,Invoice,Approved
+2025-04-26,Sales,Marketing,Campaign spend,Creative Studio,1663.97,Petty Cash,Reconciled
+2025-03-02,Operations,Travel,Client visit,Premier Hotels,812.9,Petty Cash,Pending
+2025-05-01,Engineering,Equipment,Equipment upgrade,Office Equipment Ltd,907.39,Corporate Card,Approved
+2025-01-09,Finance,Travel,Team travel,Global Travel Co,1097.57,Petty Cash,Approved
+2025-02-08,Operations,Office Supplies,Stationery,OfficeMart,209.19,Petty Cash,Reconciled
+2025-02-02,Sales,Travel,Client visit,Global Travel Co,441.04,Corporate Card,Approved
+2025-10-05,Finance,Software,Cloud platform usage,CloudForge,702.21,Bank Transfer,Approved
+2025-09-18,Operations,Equipment,Hardware purchase,TechSource,2263.42,Petty Cash,Reconciled
+2025-09-08,Engineering,Equipment,Equipment upgrade,Industrial Supply,2035.86,Corporate Card,Reconciled
+2025-06-16,Sales,Travel,Team travel,Premier Hotels,1160.13,Bank Transfer,Approved
+2025-09-16,Finance,Training,Workshop,SkillPath,244.08,Invoice,Pending
+2025-02-28,Sales,Marketing,Media placement,Creative Studio,1339.04,Invoice,Approved
+2025-11-21,Marketing,Travel,Conference travel,SkyWay Airlines,849.38,Petty Cash,Approved
+2025-06-30,Sales,Software,Annual subscription,DataSync,540.17,Corporate Card,Approved
+2025-12-04,Human Resources,Travel,Team travel,Premier Hotels,1239.46,Bank Transfer,Reconciled
+2025-02-24,Marketing,Software,Software license,DataSync,986.53,Petty Cash,Pending
+2025-06-29,Human Resources,Travel,Client visit,SkyWay Airlines,1546.63,Invoice,Approved
+2025-09-08,Finance,Training,Workshop,Business Institute,700.89,Corporate Card,Approved
+2025-06-28,Marketing,Marketing,Creative services,AdReach,1153.91,Bank Transfer,Approved
+2025-06-10,Operations,Utilities,Recurring utility,Metro Electric,584.2,Bank Transfer,Approved
+2025-03-01,Sales,Software,Software license,CloudForge,824.45,Invoice,Approved
+2025-05-18,Engineering,Travel,Client visit,Global Travel Co,990.29,Bank Transfer,Approved
+2025-03-27,Operations,Equipment,Equipment upgrade,TechSource,1882.38,Invoice,Pending
+2025-04-19,Operations,Utilities,Monthly utility charge,UtilityNet,669.92,Bank Transfer,Approved
+2025-09-04,Engineering,Equipment,Equipment upgrade,TechSource,1762.65,Invoice,Approved
+2025-08-15,Sales,Travel,Client visit,Premier Hotels,707.51,Corporate Card,Approved
+2025-08-07,Finance,Software,Annual subscription,CloudForge,555.71,Invoice,Approved
+2025-05-11,Marketing,Marketing,Campaign spend,AdReach,1466.24,Petty Cash,Approved
+2025-12-12,Sales,Marketing,Media placement,Creative Studio,1201.26,Corporate Card,Approved
+2025-02-01,Sales,Travel,Client visit,Premier Hotels,1063.12,Bank Transfer,Approved
+2025-05-04,Engineering,Travel,Conference travel,SkyWay Airlines,1172.8,Invoice,Approved
+2025-02-12,Sales,Meals,Client meal,Harvest Cafe,121.63,Invoice,Pending
+2025-05-03,Marketing,Travel,Conference travel,Premier Hotels,1201.45,Invoice,Approved
+2025-12-13,Sales,Marketing,Media placement,BrandWorks,1359.11,Invoice,Approved
+2025-05-12,Human Resources,Travel,Team travel,Premier Hotels,539.42,Invoice,Approved
+2025-11-24,Human Resources,Meals,Team lunch,Catering Plus,210.67,Invoice,Approved
+2025-06-28,Marketing,Marketing,Creative services,BrandWorks,989.69,Corporate Card,Approved
+2025-09-09,Sales,Travel,Client visit,Premier Hotels,399.68,Petty Cash,Approved
+2025-06-14,Marketing,Meals,Team lunch,Harvest Cafe,88.79,Bank Transfer,Approved
+2025-04-06,Engineering,Software,Software license,CloudForge,417.71,Corporate Card,Pending
+2025-10-03,Marketing,Software,Cloud platform usage,ProductivityHub,2010.77,Bank Transfer,Pending
+2025-12-15,Finance,Training,Course enrollment,Business Institute,1210.76,Bank Transfer,Approved
+2025-04-05,Engineering,Travel,Team travel,Global Travel Co,838.0,Corporate Card,Approved
+2025-10-08,Sales,Travel,Team travel,Premier Hotels,1156.05,Petty Cash,Approved
+2025-04-05,Human Resources,Travel,Conference travel,Premier Hotels,1063.01,Corporate Card,Pending
+2025-09-16,Marketing,Software,Cloud platform usage,ProductivityHub,721.9,Bank Transfer,Pending
+2025-10-12,Marketing,Travel,Conference travel,Global Travel Co,1086.27,Bank Transfer,Approved
+2025-06-11,Marketing,Marketing,Creative services,BrandWorks,1458.78,Petty Cash,Approved
+2025-09-23,Human Resources,Travel,Team travel,Premier Hotels,249.11,Invoice,Approved
+2025-04-09,Sales,Meals,Team lunch,Catering Plus,122.14,Petty Cash,Approved
+2025-01-29,Engineering,Equipment,Hardware purchase,Office Equipment Ltd,426.47,Corporate Card,Approved
+2025-02-04,Sales,Meals,Team lunch,City Bistro,141.77,Petty Cash,Approved
+2025-06-10,Marketing,Marketing,Creative services,BrandWorks,1198.05,Petty Cash,Approved
+2025-11-21,Sales,Meals,Catering,Catering Plus,191.23,Bank Transfer,Approved
+2025-02-15,Sales,Travel,Team travel,Global Travel Co,1344.89,Invoice,Approved
+2025-06-14,Finance,Software,Cloud platform usage,DataSync,2401.46,Corporate Card,Pending
+2025-09-11,Finance,Training,Course enrollment,Business Institute,395.94,Petty Cash,Reconciled
+2025-03-14,Sales,Travel,Team travel,SkyWay Airlines,1111.32,Petty Cash,Approved
+2025-09-17,Marketing,Travel,Conference travel,Global Travel Co,774.47,Bank Transfer,Approved
+2025-04-21,Engineering,Travel,Conference travel,Global Travel Co,949.54,Invoice,Reconciled
+2025-10-19,Marketing,Marketing,Media placement,AdReach,1614.18,Bank Transfer,Approved
+2025-07-28,Operations,Utilities,Recurring utility,ClearWater,418.49,Corporate Card,Approved
+2025-07-16,Finance,Software,Software license,DataSync,833.29,Invoice,Approved
+2025-03-05,Human Resources,Office Supplies,Desk supplies,OfficeMart,222.68,Invoice,Approved
+2025-06-16,Sales,Meals,Client meal,Harvest Cafe,93.22,Petty Cash,Approved
+2025-11-05,Marketing,Travel,Conference travel,Premier Hotels,1273.82,Petty Cash,Pending
+2025-01-08,Finance,Software,Annual subscription,ProductivityHub,808.92,Bank Transfer,Approved
+2025-10-01,Engineering,Equipment,Hardware purchase,Industrial Supply,1864.21,Petty Cash,Pending
+2025-06-27,Engineering,Equipment,Office hardware,Office Equipment Ltd,1319.74,Invoice,Approved
+2025-09-17,Finance,Training,Professional development,Learning Academy,335.65,Invoice,Reconciled
+2025-08-27,Sales,Marketing,Campaign spend,AdReach,974.18,Invoice,Approved
+2025-06-05,Human Resources,Travel,Conference travel,Premier Hotels,1130.41,Petty Cash,Pending
+2025-04-22,Marketing,Travel,Team travel,Premier Hotels,632.25,Invoice,Approved
+2025-08-14,Human Resources,Travel,Client visit,Premier Hotels,1095.47,Corporate Card,Approved
+2025-02-20,Marketing,Software,Annual subscription,CloudForge,367.5,Corporate Card,Pending
+2025-07-30,Sales,Meals,Team lunch,Catering Plus,130.0,Bank Transfer,Reconciled
+2025-02-04,Finance,Software,Cloud platform usage,CloudForge,674.94,Invoice,Reconciled
+2025-08-22,Engineering,Equipment,Hardware purchase,Industrial Supply,3340.43,Invoice,Approved
+2025-08-15,Marketing,Software,Annual subscription,DataSync,336.66,Bank Transfer,Approved
+2025-01-31,Engineering,Software,Cloud platform usage,DataSync,984.88,Invoice,Reconciled
+2025-09-30,Sales,Software,Cloud platform usage,ProductivityHub,684.09,Petty Cash,Pending
+2025-05-30,Operations,Office Supplies,Stationery,OfficeMart,205.9,Bank Transfer,Approved
+2025-10-11,Finance,Travel,Conference travel,Global Travel Co,989.35,Bank Transfer,Pending
+2025-01-15,Human Resources,Office Supplies,Office consumables,Workspace Depot,208.02,Invoice,Reconciled
+2025-03-06,Operations,Office Supplies,Desk supplies,Workspace Depot,170.32,Bank Transfer,Approved
+2025-06-27,Marketing,Marketing,Campaign spend,Creative Studio,1810.7,Petty Cash,Pending
+2025-03-09,Sales,Marketing,Creative services,AdReach,1008.28,Petty Cash,Pending
+2025-04-29,Engineering,Equipment,Equipment upgrade,Office Equipment Ltd,2513.31,Invoice,Approved
+2025-08-26,Operations,Utilities,Recurring utility,ClearWater,402.73,Bank Transfer,Pending
+2025-02-22,Finance,Travel,Client visit,Premier Hotels,929.97,Invoice,Approved
+2025-09-01,Human Resources,Meals,Catering,Harvest Cafe,87.47,Corporate Card,Reconciled
+2025-02-07,Sales,Travel,Client visit,Global Travel Co,1101.3,Bank Transfer,Reconciled
+2025-03-05,Marketing,Travel,Team travel,SkyWay Airlines,1430.5,Corporate Card,Reconciled
+2025-07-31,Operations,Office Supplies,Desk supplies,Paper & Co,175.13,Corporate Card,Pending
+2025-10-13,Operations,Travel,Conference travel,Premier Hotels,884.54,Corporate Card,Approved
+2025-03-03,Operations,Equipment,Hardware purchase,TechSource,1097.79,Invoice,Approved
+2025-04-18,Marketing,Marketing,Media placement,AdReach,1103.7,Corporate Card,Approved
+2025-11-30,Marketing,Marketing,Media placement,BrandWorks,531.03,Invoice,Reconciled
+2025-12-23,Engineering,Training,Course enrollment,SkillPath,326.64,Bank Transfer,Approved
+2025-07-29,Engineering,Software,Cloud platform usage,CloudForge,701.59,Bank Transfer,Approved
+2025-06-10,Operations,Office Supplies,Desk supplies,Workspace Depot,263.1,Petty Cash,Approved
+2025-05-05,Human Resources,Training,Professional development,Learning Academy,951.95,Invoice,Pending
+2025-08-09,Human Resources,Training,Workshop,Learning Academy,381.45,Invoice,Approved
+2025-08-01,Operations,Travel,Client visit,SkyWay Airlines,1427.24,Invoice,Approved
+2025-04-17,Operations,Utilities,Recurring utility,Metro Electric,564.36,Corporate Card,Reconciled
+2025-01-09,Engineering,Software,Cloud platform usage,ProductivityHub,615.59,Corporate Card,Approved
+2025-02-24,Human Resources,Travel,Client visit,Premier Hotels,1093.84,Invoice,Approved
+2025-12-12,Engineering,Software,Software license,DataSync,664.09,Petty Cash,Approved
+2025-05-31,Marketing,Meals,Client meal,City Bistro,145.41,Corporate Card,Approved
+2025-06-23,Operations,Utilities,Recurring utility,ClearWater,445.68,Corporate Card,Approved
+2025-06-18,Operations,Utilities,Service fee,ClearWater,265.54,Petty Cash,Reconciled
+2025-10-09,Engineering,Software,Annual subscription,CloudForge,298.83,Petty Cash,Approved
+2025-01-24,Operations,Equipment,Equipment upgrade,Office Equipment Ltd,2211.54,Corporate Card,Approved
+2025-01-30,Operations,Equipment,Hardware purchase,TechSource,1625.68,Bank Transfer,Approved
+2025-04-10,Finance,Training,Course enrollment,Learning Academy,379.86,Invoice,Approved
+2025-06-25,Human Resources,Training,Professional development,Learning Academy,481.43,Corporate Card,Approved
+2025-08-30,Human Resources,Training,Professional development,Learning Academy,613.55,Bank Transfer,Reconciled
+2025-06-26,Engineering,Training,Workshop,SkillPath,510.3,Bank Transfer,Approved
+2025-06-08,Finance,Software,Annual subscription,ProductivityHub,500.75,Invoice,Approved
+2025-12-04,Operations,Equipment,Equipment upgrade,TechSource,2572.56,Bank Transfer,Approved
+2025-02-27,Operations,Equipment,Office hardware,TechSource,2794.89,Bank Transfer,Approved
+2025-07-25,Human Resources,Travel,Conference travel,Premier Hotels,1114.44,Bank Transfer,Approved
+2025-07-15,Engineering,Equipment,Equipment upgrade,Office Equipment Ltd,2413.41,Petty Cash,Approved
+2025-06-20,Operations,Utilities,Monthly utility charge,UtilityNet,746.04,Corporate Card,Pending
+2025-10-18,Finance,Training,Workshop,Business Institute,669.86,Corporate Card,Reconciled
+2025-04-07,Sales,Software,Cloud platform usage,ProductivityHub,789.71,Corporate Card,Reconciled
+2025-12-10,Sales,Marketing,Media placement,BrandWorks,1451.31,Petty Cash,Approved
+2025-04-30,Operations,Equipment,Hardware purchase,Industrial Supply,2127.39,Petty Cash,Pending
+2025-07-16,Operations,Office Supplies,Stationery,Paper & Co,110.87,Invoice,Approved
+2025-07-07,Finance,Software,Annual subscription,CloudForge,809.41,Corporate Card,Approved
+2025-11-02,Engineering,Travel,Team travel,Global Travel Co,499.19,Petty Cash,Approved
+2025-06-08,Sales,Software,Cloud platform usage,CloudForge,469.23,Bank Transfer,Approved
+2025-04-13,Operations,Travel,Team travel,Global Travel Co,1383.44,Petty Cash,Approved
+2025-01-08,Marketing,Meals,Team lunch,City Bistro,181.17,Bank Transfer,Approved
+2025-05-11,Marketing,Travel,Conference travel,SkyWay Airlines,1444.56,Petty Cash,Reconciled
+2025-10-25,Sales,Meals,Catering,Harvest Cafe,126.69,Petty Cash,Pending
+2025-01-04,Marketing,Marketing,Campaign spend,BrandWorks,716.06,Corporate Card,Approved
+2025-11-19,Engineering,Travel,Client visit,Global Travel Co,870.05,Invoice,Reconciled
+2025-07-15,Engineering,Training,Course enrollment,Business Institute,497.14,Bank Transfer,Reconciled
+2025-02-20,Engineering,Equipment,Equipment upgrade,TechSource,1849.76,Bank Transfer,Reconciled
+2025-04-19,Engineering,Travel,Conference travel,Premier Hotels,1326.95,Bank Transfer,Approved
+2025-07-19,Finance,Office Supplies,Desk supplies,Paper & Co,157.24,Invoice,Reconciled
+2025-04-24,Marketing,Meals,Catering,Catering Plus,157.25,Bank Transfer,Approved
+2025-02-09,Sales,Software,Annual subscription,DataSync,425.09,Invoice,Pending
+2025-08-28,Sales,Travel,Team travel,Global Travel Co,1099.73,Invoice,Reconciled
+2025-08-31,Engineering,Equipment,Equipment upgrade,Industrial Supply,1801.96,Petty Cash,Approved
+2025-02-12,Marketing,Software,Annual subscription,CloudForge,479.42,Petty Cash,Approved
+2025-04-12,Human Resources,Travel,Client visit,Global Travel Co,871.59,Corporate Card,Approved
+2025-03-29,Marketing,Marketing,Campaign spend,BrandWorks,1122.65,Petty Cash,Approved
+2025-08-26,Engineering,Equipment,Office hardware,TechSource,1629.8,Corporate Card,Approved
+2025-09-20,Sales,Marketing,Campaign spend,BrandWorks,1943.96,Invoice,Reconciled
+2025-09-19,Sales,Software,Annual subscription,CloudForge,627.6,Bank Transfer,Reconciled
+2025-12-04,Finance,Software,Annual subscription,ProductivityHub,594.51,Invoice,Approved
+2025-10-04,Engineering,Training,Professional development,Learning Academy,127.63,Invoice,Approved
+2025-04-26,Finance,Training,Course enrollment,Learning Academy,329.77,Petty Cash,Approved
+2025-02-08,Finance,Software,Software license,ProductivityHub,590.15,Bank Transfer,Reconciled
+2025-08-10,Engineering,Training,Workshop,SkillPath,364.78,Petty Cash,Reconciled
+2025-11-26,Human Resources,Meals,Team lunch,City Bistro,207.7,Bank Transfer,Approved
+2025-12-18,Marketing,Software,Software license,ProductivityHub,612.48,Corporate Card,Approved
+2025-03-24,Engineering,Equipment,Equipment upgrade,Industrial Supply,2611.72,Bank Transfer,Pending
+2025-03-27,Operations,Travel,Client visit,SkyWay Airlines,970.52,Invoice,Approved
+2025-01-14,Marketing,Marketing,Creative services,BrandWorks,1215.64,Invoice,Approved
+2025-02-20,Marketing,Meals,Team lunch,Harvest Cafe,135.65,Petty Cash,Approved
+2025-07-19,Sales,Travel,Client visit,Global Travel Co,951.26,Corporate Card,Approved
+2025-07-16,Sales,Marketing,Creative services,BrandWorks,6048.74,Bank Transfer,Approved
+2025-05-14,Operations,Office Supplies,Desk supplies,OfficeMart,33.86,Petty Cash,Approved
+2025-04-22,Sales,Meals,Client meal,City Bistro,41.92,Bank Transfer,Approved
+2025-10-26,Sales,Travel,Client visit,SkyWay Airlines,769.4,Corporate Card,Pending
+2025-06-15,Marketing,Software,Cloud platform usage,ProductivityHub,653.31,Petty Cash,Pending
+2025-10-18,Operations,Utilities,Service fee,UtilityNet,645.6,Bank Transfer,Approved
+2025-12-13,Operations,Equipment,Office hardware,TechSource,2098.04,Petty Cash,Approved
+2025-04-25,Marketing,Software,Annual subscription,DataSync,562.58,Petty Cash,Approved
+2025-03-14,Finance,Travel,Client visit,Premier Hotels,1288.83,Petty Cash,Pending
+2025-12-10,Operations,Equipment,Hardware purchase,Industrial Supply,2449.02,Invoice,Approved
+2025-08-17,Operations,Office Supplies,Stationery,OfficeMart,191.6,Petty Cash,Approved
+2025-04-15,Marketing,Software,Software license,CloudForge,869.0,Petty Cash,Approved
+2025-08-12,Engineering,Travel,Team travel,Premier Hotels,1040.65,Bank Transfer,Approved
+2025-07-05,Sales,Meals,Client meal,Harvest Cafe,112.49,Corporate Card,Approved
+2025-11-22,Marketing,Marketing,Media placement,BrandWorks,1493.08,Bank Transfer,Approved
+2025-04-03,Engineering,Travel,Client visit,SkyWay Airlines,986.78,Invoice,Approved
+2025-12-23,Engineering,Software,Cloud platform usage,CloudForge,650.3,Invoice,Pending
+2025-12-03,Operations,Equipment,Office hardware,Office Equipment Ltd,2727.96,Corporate Card,Approved
+2025-03-07,Human Resources,Training,Course enrollment,Business Institute,68.25,Invoice,Approved
+2025-03-01,Operations,Utilities,Monthly utility charge,Metro Electric,261.98,Corporate Card,Pending
+2025-07-11,Marketing,Meals,Catering,Harvest Cafe,81.83,Invoice,Approved
+2025-01-17,Engineering,Software,Annual subscription,CloudForge,567.36,Invoice,Approved
+2025-04-18,Sales,Marketing,Media placement,AdReach,1093.06,Invoice,Reconciled
+2025-06-06,Human Resources,Office Supplies,Office consumables,Paper & Co,85.04,Bank Transfer,Approved
+2025-12-15,Human Resources,Training,Professional development,Business Institute,314.49,Bank Transfer,Approved
+2025-12-24,Human Resources,Training,Course enrollment,Learning Academy,335.38,Invoice,Approved
+2025-02-24,Finance,Travel,Team travel,Global Travel Co,1767.09,Invoice,Approved
+2025-11-18,Marketing,Software,Annual subscription,CloudForge,1059.9,Petty Cash,Approved
+2025-02-02,Engineering,Software,Software license,ProductivityHub,556.33,Bank Transfer,Reconciled
+2025-09-27,Operations,Travel,Team travel,Global Travel Co,829.11,Bank Transfer,Approved
+2025-11-01,Engineering,Equipment,Office hardware,Office Equipment Ltd,1076.0,Bank Transfer,Approved
+2025-11-17,Sales,Travel,Team travel,Global Travel Co,315.55,Invoice,Pending
+2025-03-22,Operations,Travel,Client visit,Premier Hotels,911.14,Corporate Card,Approved
+2025-11-18,Finance,Software,Cloud platform usage,ProductivityHub,422.99,Bank Transfer,Approved
+2025-02-11,Sales,Marketing,Campaign spend,AdReach,1164.36,Corporate Card,Approved
+2025-07-06,Operations,Travel,Conference travel,Global Travel Co,417.93,Invoice,Approved
+2025-06-19,Sales,Marketing,Creative services,Creative Studio,879.97,Petty Cash,Approved
+2025-04-24,Human Resources,Office Supplies,Desk supplies,Workspace Depot,189.36,Petty Cash,Reconciled
+2025-01-08,Sales,Meals,Team lunch,City Bistro,157.94,Bank Transfer,Approved
+2025-10-05,Engineering,Software,Cloud platform usage,ProductivityHub,744.97,Corporate Card,Pending
+2025-05-01,Operations,Equipment,Office hardware,Office Equipment Ltd,968.09,Corporate Card,Pending
+2025-08-27,Operations,Travel,Conference travel,Global Travel Co,1234.18,Corporate Card,Approved
+2025-05-28,Marketing,Marketing,Campaign spend,Creative Studio,863.91,Petty Cash,Approved
+2025-05-15,Operations,Travel,Conference travel,Global Travel Co,1160.43,Petty Cash,Approved
+2025-11-16,Sales,Meals,Team lunch,Catering Plus,139.48,Invoice,Reconciled
+2025-02-04,Human Resources,Office Supplies,Office consumables,Paper & Co,93.29,Corporate Card,Reconciled
+2025-09-23,Engineering,Software,Software license,CloudForge,578.07,Corporate Card,Reconciled
+2025-09-26,Engineering,Training,Course enrollment,Learning Academy,541.38,Petty Cash,Approved
+2025-05-17,Engineering,Software,Software license,CloudForge,789.45,Bank Transfer,Pending
+2025-04-05,Marketing,Travel,Team travel,Premier Hotels,903.12,Corporate Card,Approved
+2025-01-02,Sales,Marketing,Media placement,BrandWorks,7003.28,Corporate Card,Pending
+2025-12-04,Operations,Utilities,Recurring utility,UtilityNet,703.37,Bank Transfer,Approved
+2025-12-08,Engineering,Equipment,Equipment upgrade,Industrial Supply,1638.31,Invoice,Pending
+2025-03-28,Human Resources,Office Supplies,Stationery,OfficeMart,227.26,Petty Cash,Pending
+2025-01-12,Marketing,Marketing,Creative services,AdReach,2012.19,Bank Transfer,Reconciled
+2025-02-14,Engineering,Equipment,Hardware purchase,Industrial Supply,3035.11,Invoice,Approved
+2025-01-25,Finance,Training,Course enrollment,Learning Academy,273.7,Corporate Card,Approved
+2025-10-27,Human Resources,Office Supplies,Office consumables,OfficeMart,121.63,Corporate Card,Approved
+2025-11-18,Sales,Software,Software license,DataSync,987.82,Corporate Card,Approved
+2025-02-25,Human Resources,Travel,Conference travel,Premier Hotels,598.12,Petty Cash,Approved
+2025-09-26,Operations,Utilities,Service fee,ClearWater,279.3,Invoice,Approved
+2025-03-06,Finance,Software,Cloud platform usage,ProductivityHub,539.39,Petty Cash,Reconciled
+2025-05-13,Sales,Travel,Team travel,Premier Hotels,1089.73,Corporate Card,Approved
+2025-08-04,Finance,Office Supplies,Desk supplies,OfficeMart,173.55,Corporate Card,Pending
+2025-09-17,Sales,Travel,Client visit,Global Travel Co,733.69,Petty Cash,Approved
+2025-11-11,Finance,Software,Annual subscription,ProductivityHub,496.62,Corporate Card,Approved
+2025-01-17,Sales,Software,Annual subscription,ProductivityHub,487.94,Corporate Card,Pending
+2025-03-12,Marketing,Meals,Catering,Harvest Cafe,96.9,Invoice,Approved
+2025-04-11,Finance,Travel,Client visit,Premier Hotels,1708.64,Invoice,Approved
+2025-04-22,Operations,Office Supplies,Office consumables,Workspace Depot,198.74,Corporate Card,Approved
+2025-12-26,Operations,Equipment,Hardware purchase,Industrial Supply,2358.66,Bank Transfer,Reconciled
+2025-10-07,Human Resources,Office Supplies,Office consumables,OfficeMart,149.19,Invoice,Pending
+2025-04-26,Sales,Travel,Conference travel,Global Travel Co,888.17,Bank Transfer,Approved
+2025-12-16,Sales,Marketing,Campaign spend,AdReach,900.31,Bank Transfer,Approved
+2025-06-29,Engineering,Training,Course enrollment,Business Institute,34.51,Corporate Card,Approved
+2025-06-30,Finance,Training,Course enrollment,Learning Academy,966.68,Bank Transfer,Reconciled
+2025-06-06,Finance,Travel,Conference travel,Premier Hotels,347.97,Petty Cash,Approved
+2025-02-21,Engineering,Training,Professional development,SkillPath,397.86,Invoice,Pending
+2025-12-03,Marketing,Software,Software license,ProductivityHub,378.06,Petty Cash,Approved
+2025-01-06,Marketing,Software,Cloud platform usage,ProductivityHub,951.43,Corporate Card,Approved
+2025-03-04,Finance,Travel,Team travel,Premier Hotels,935.22,Corporate Card,Approved
+2025-03-24,Operations,Equipment,Office hardware,TechSource,2613.06,Invoice,Reconciled
+2025-04-11,Sales,Meals,Catering,Catering Plus,160.14,Corporate Card,Approved
+2025-02-17,Operations,Travel,Conference travel,SkyWay Airlines,1210.2,Invoice,Approved
+2025-01-07,Sales,Marketing,Media placement,AdReach,821.62,Petty Cash,Approved
+2025-09-01,Operations,Travel,Conference travel,SkyWay Airlines,1124.21,Bank Transfer,Approved
+2025-12-15,Finance,Software,Cloud platform usage,DataSync,815.78,Invoice,Approved
+2025-02-13,Marketing,Travel,Conference travel,SkyWay Airlines,758.26,Invoice,Reconciled
+2025-04-17,Operations,Travel,Client visit,SkyWay Airlines,1136.05,Corporate Card,Approved
+2025-07-02,Sales,Marketing,Media placement,BrandWorks,1437.8,Petty Cash,Approved
+2025-02-16,Operations,Travel,Conference travel,SkyWay Airlines,910.89,Petty Cash,Pending
+2025-10-04,Finance,Office Supplies,Stationery,Paper & Co,210.17,Bank Transfer,Pending
